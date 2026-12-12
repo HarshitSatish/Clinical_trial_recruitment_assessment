@@ -34,7 +34,7 @@ with no sites recorded are Withdrawn, compared with 3.0% of trials with sites re
 
 **We could not verify 6 claims** from a single AACT snapshot. The main
 uncertainty is when site counts were recorded: at registration or later. See
-`reports/eda_unproven_claims.csv`.
+`reports/eda/eda_unproven_claims.csv`.
 
 **Group rates describe groups.** Every rate in this project summarizes a set of trials.
 We do not apply a group's rate to an individual trial, since it leaves out other details
@@ -102,7 +102,7 @@ sponsor, the model handles the missing feature natively. It then has less inform
 than it had during testing.
 
 **We fitted the model once, on 1999–2018 data.** It does not retrain automatically.
-We use the drift checks in notebook 04 to identify when it needs refitting.
+We use the drift checks in notebook 03 to identify when it needs refitting.
 
 *Generated 2026-12-11*
 <!-- Prediction model (04_prediction):end -->

@@ -1,8 +1,5 @@
-data/*
-parquet/*
-.env
-
 __pycache__/
+.env
 .venv/
 .ruff_cache/
 
@@ -11,3 +8,5 @@ __pycache__/
 .vscode/
 
 aact.duckdb
+data/*
+dev_rough/*
