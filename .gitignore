@@ -11,4 +11,5 @@ venv/
 
 aact.duckdb
 data/*
+parquet/*
 dev_rough/*
