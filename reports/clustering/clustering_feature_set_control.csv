@@ -1,0 +1,7 @@
+features,columns,k,real,shuffled,gap,ratio
+design only,41,3,0.207,0.068,0.138,3.02
+design only,41,5,0.183,0.055,0.128,3.33
+design only,41,7,0.141,0.062,0.079,2.28
+design + sites,43,3,0.189,0.226,-0.037,0.84
+design + sites,43,5,0.188,0.087,0.101,2.15
+design + sites,43,7,0.178,0.072,0.106,2.48

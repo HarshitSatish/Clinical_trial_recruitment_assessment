@@ -1,12 +1,14 @@
 import os
 import sys
 import duckdb
+from dotenv import load_dotenv
 
 TABLES = [
     "studies", "calculated_values", "designs", "eligibilities",
     "sponsors", "browse_conditions", "interventions", "countries",
 ]
 
+load_dotenv()
 user = os.environ.get("PGUSER")
 password = os.environ.get("PGPASSWORD", "")
 database = os.environ.get("PGDATABASE", "aact")

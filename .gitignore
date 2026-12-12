@@ -1,3 +1,15 @@
 aact.duckdb
 parquet/*.parquet
 !parquet/mart_trial_analysis.parquet
+__pycache__/
+.env
+.venv/
+.ruff_cache/
+
+.DS_Store
+.python-version
+.vscode/
+
+aact.duckdb
+data/*
+dev_rough/*

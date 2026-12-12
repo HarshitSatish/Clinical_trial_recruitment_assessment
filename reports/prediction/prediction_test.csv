@@ -1,0 +1,3 @@
+,base_rate,pr_auc,lift_over_base,roc_auc,recall_top10,recall_top20,brier,lift
+test (2020-2021),0.1667,0.4838,2.9027,0.7933,0.3256,0.5244,0.1139,2.9
+validation (ref.),0.1596,0.3829,2.3986,0.7486,0.276,0.4535,0.1169,2.4
