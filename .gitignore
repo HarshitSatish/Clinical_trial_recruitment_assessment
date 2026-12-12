@@ -1,0 +1,3 @@
+aact.duckdb
+parquet/*.parquet
+!parquet/mart_trial_analysis.parquet
