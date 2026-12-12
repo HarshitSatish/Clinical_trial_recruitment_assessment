@@ -26,6 +26,7 @@ features:
   - country_count
   - criteria_length
   - sponsor_prior_stop_rate
+  - sponsor_prior_trial_count
 
   # boolean
   - has_dmc
