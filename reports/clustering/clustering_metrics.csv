@@ -1,0 +1,12 @@
+metric,value
+k,5.0
+silhouette,0.1822
+davies_bouldin,1.9123
+silhouette_shuffled,0.0583
+real_over_shuffled,3.1226
+ari_vs_ward,0.6235
+ari_bootstrap_mean,0.9145
+ari_seed_mean,0.6756
+share_negative_silhouette,0.0356
+pca_variance_2_axes,0.4009
+max_share_drift_train_to_test,0.4406

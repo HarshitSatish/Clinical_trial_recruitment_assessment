@@ -1,0 +1,18 @@
+column,kind,before,after,measure,missing before,missing after,change,change %
+phase,text,0.484,0.409,share of 'NA',0.0,0.0,-0.075,-15.5
+intervention_types,text,0.381,0.431,share of 'DRUG',0.0,0.0,0.05,13.1
+criteria_length,number,921.0,984.0,median,0.0,0.0,63.0,6.8
+lead_agency_class,text,0.644,0.609,share of 'OTHER',0.0,0.0,-0.035,-5.4
+primary_purpose,text,0.624,0.654,share of 'TREATMENT',0.019,0.026,0.03,4.8
+intervention_model,text,0.587,0.568,share of 'PARALLEL',0.019,0.026,-0.019,-3.2
+allocation,text,0.667,0.654,share of 'RANDOMIZED',0.016,0.023,-0.013,-1.9
+masking,text,0.532,0.539,share of 'NONE',0.015,0.021,0.007,1.3
+gender,text,0.852,0.853,share of 'ALL',0.001,0.001,0.001,0.1
+number_of_arms,number,2.0,2.0,median,0.067,0.093,0.0,0.0
+number_of_facilities,number,1.0,1.0,median,0.074,0.083,0.0,0.0
+min_age_years,number,18.0,18.0,median,0.044,0.046,0.0,0.0
+collaborator_count,number,0.0,0.0,median,0.0,0.0,0.0,0.0
+intervention_count,number,2.0,2.0,median,0.0,0.0,0.0,0.0
+condition_count,number,1.0,1.0,median,0.208,0.184,0.0,0.0
+country_count,number,1.0,1.0,median,0.074,0.084,0.0,0.0
+max_age_years,number,65.0,65.0,median,0.447,0.468,0.0,0.0

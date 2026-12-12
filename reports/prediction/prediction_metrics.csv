@@ -1,0 +1,11 @@
+metric,value
+pr_auc_validation,0.3829
+pr_auc_test,0.4838
+roc_auc_test,0.7933
+brier_test,0.1139
+base_rate_test,0.1667
+lift_over_base_rate_test,2.9027
+threshold,0.2249
+flagged_share_test,0.1804
+precision_test,0.4522
+recall_test,0.4893

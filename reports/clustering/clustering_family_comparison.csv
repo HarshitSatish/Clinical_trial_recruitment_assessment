@@ -1,0 +1,4 @@
+model,n_clusters,noise_share,largest_share,silhouette,davies_bouldin,calinski_harabasz
+K-means k=5 (shipped),5,0.0,0.388,0.18,1.902,782.547
+Ward k=5,5,0.0,0.299,0.132,2.317,638.479
+GMM k=5,5,0.0,0.252,0.154,3.389,497.031

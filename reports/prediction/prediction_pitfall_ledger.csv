@@ -1,0 +1,13 @@
+Pitfall,How it applies here,What we do
+Observational data,"Registry entries, not a designed experiment",Review SHAP top features for unintended proxies
+Selection bias,UNKNOWN-status trials never enter the cohort,Cohort funnel + kept vs dropped comparison
+Survivorship bias,"Only finished trials qualify, so recent years skew short",Duration by registration year; note in limitations
+Berkson / collider,Filtering on an outcome can induce feature correlations,Report that the cohort conditions on status
+Data leakage,Future information reaching training,"Time split, fit on train only, feature guard, shuffled-label control"
+Auto-correlation leakage,Sponsors run near-identical trials,Gap years between blocks + near-duplicate scan across splits
+Feedback loop,"Not live, so no loop yet",Log every prediction; note the risk if ever deployed
+Confounding,Era and sponsor type drive both design and outcome,Stratified subgroup tables
+p-hacking,Many subgroup comparisons,Benjamini-Hochberg across subgroup tests; log every run to MLflow
+Simpson's paradox,Phase effect may reverse inside sponsor class,Explicit pooled vs stratified comparison
+Ecological fallacy,Group stop rates are not individual risks,Group sizes beside every rate; app shows per-trial score only
+Goodhart's law,PR-AUC is the tuned proxy,"Report ROC-AUC, recall@10%, Brier beside it"

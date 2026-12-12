@@ -1,0 +1,21 @@
+decision,rule,evidence,cost,used by
+Cohort cutoff,keep registration_year <= 2021,section 3: Terminated fell ~60% while Withdrawn fell ~34% (censoring signature); composition also shifted; no test supports genuine improvement,"loses ~18% of trials, and the most recent registrations are never evaluated",all
+Split by date,train<=2015 | gap | val<=2018 | gap | test,"section 4: the tool scores unstarted trials, so a random split learns from the future",base rate drifts across slices (.1504 / .1596 / .1667); COVID hits validation hardest,04
+Gap year between slices,drop one year at each boundary,section 4.1: MEASURED. 42.7% of trials sit in a sponsor-and-design group spanning the 2015/2016 boundary (upper bound),~14% of the cohort,04
+Split key = registration year,not start year,section 4.3: registration is when a user would score a trial,"~20% of trials start more than a year later, so some sit in a slice whose era they did not run in",04
+Headline metric,PR-AUC; floor = 0.1504,"section 4.4: only ~15% of trials stop, so accuracy is misleading",harder to explain to a non-technical reader,04
+Missing numbers: trees,"pass NaN through, no imputation",section 5: CatBoost and XGBoost learn the best direction for missing rows,none; notebook 04 tests this against imputation,04
+Missing numbers: other models,"median, fitted on train only","section 5: logistic regression, k-means and LOF cannot accept NaN",invents values; worst for max_age_years at ~48% missing,"03,04,05"
+NO was-missing flag,"number_of_facilities, site_band, country_count, sponsor_prior_trial_count",section 5.3: PROVEN. Withdrawn is 13.7% of the missing-sites group vs 3.0% otherwise; the registry defines Withdrawn as halting before first enrollment,gives up a signal that would improve historical scores,04
+Missing text,literal 'Unknown' as a category,section 5: dropping those rows would bias the cohort,none material,all
+Missing yes/no,three states: yes / no / Unknown,section 1: a blank is not a no,none material,all
+has_upper_age_limit,add as an explicit yes/no column,"section 1: most adult trials have no upper limit; a fact, not a gap",none,all
+Cap categories,"top 30 per column, rest become 'Other'",section 6: near-ID columns give pure leaves that do not generalise; capping keeps one-hot width manageable for distance methods,rare categories lose their identity,all
+"Drop is_multinational for 04-LR, 03, 05",keep it for the tree models,section 8: Cramer's V 0.708 with has_us_facility,none; it is derivable from country_count,"03,04,05"
+Impossible ages,null max_age_years below 0.01 or above 100,sections 1 and 7: one minute and 150 years are not age limits,none,all
+sponsor_prior_stop_rate,keep for now; notebook 04 runs the ablation,"section 4.5: the mart builds it with a start-date cutoff, but we split on registration year, so late-starting trials can carry history from a later era","if the exposure test came out badly, scores on those rows are optimistic",04
+sponsor_prior_trial_count,"add to features.yml, with NO was-missing flag","section 4.5: a plain count, no label in it, same cleared start-date cutoff as the rate. Section 5.2: its 1.70% missing is outcome-driven (22.6% stop rate when missing vs 14.9%), because missing means the trial has no start date",the count is available for only 98.3% of trials and the gap is not random,"03,04,05"
+Watch condition_count,"keep, but inspect its importance in notebook 04",section 5.4: PROVEN. Its missing rate climbs from 2.7% in 1999 to 24.1% in 2021,may not transfer from old trials to new,04
+Site count ablation,train every model with and without number_of_facilities,section 5.3: site counts reflect the trial's final state in this snapshot,doubles the number of model runs,04
+Report the label honestly,quote 31.1% (strict); best estimate 33.2%; 33.4% is a ceiling,"section 2.2: PROVEN. The label is 'stopped early', broader than 'failed to recruit'. The broad pattern adds 'participant' and 'subject', which match sentences that are not about recruitment, so it overcounts","weakens the headline framing, correctly",04
+Scaling and skew,"log-transform 7 skewed columns, then z-score","section 7: k-means and LOF are distance-based, so unscaled columns dominate",cluster centroids harder to read in original units,"03,05"

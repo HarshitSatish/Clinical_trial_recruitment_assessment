@@ -1,0 +1,37 @@
+[
+  {
+    "cluster": 0,
+    "name": "mixed non-randomised early phase, academic",
+    "trials_train": 21034,
+    "share_train": 0.1426,
+    "stop_rate_train": 0.1547
+  },
+  {
+    "cluster": 1,
+    "name": "many-arm industry phase 1",
+    "trials_train": 5307,
+    "share_train": 0.036,
+    "stop_rate_train": 0.1091
+  },
+  {
+    "cluster": 2,
+    "name": "single-arm academic, phase not stated",
+    "trials_train": 29275,
+    "share_train": 0.1985,
+    "stop_rate_train": 0.2015
+  },
+  {
+    "cluster": 3,
+    "name": "randomised academic, no phase stated, single site",
+    "trials_train": 56819,
+    "share_train": 0.3853,
+    "stop_rate_train": 0.1404
+  },
+  {
+    "cluster": 4,
+    "name": "randomised industry phase 3, multi-site",
+    "trials_train": 35018,
+    "share_train": 0.2375,
+    "stop_rate_train": 0.1274
+  }
+]

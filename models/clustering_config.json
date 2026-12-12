@@ -1,0 +1,87 @@
+{
+  "variant": "design only",
+  "k": 5,
+  "cat_cols": [
+    "phase",
+    "allocation",
+    "masking",
+    "intervention_model",
+    "primary_purpose",
+    "lead_agency_class"
+  ],
+  "num_cols": [
+    "number_of_arms"
+  ],
+  "feature_order": [
+    "phase",
+    "allocation",
+    "masking",
+    "intervention_model",
+    "primary_purpose",
+    "lead_agency_class",
+    "number_of_arms"
+  ],
+  "skewed_log1p": [],
+  "category_whitelist": {
+    "phase": [
+      "EARLY_PHASE1",
+      "NA",
+      "PHASE1",
+      "PHASE1/PHASE2",
+      "PHASE2",
+      "PHASE2/PHASE3",
+      "PHASE3",
+      "PHASE4",
+      "Unknown"
+    ],
+    "allocation": [
+      "NA",
+      "NON_RANDOMIZED",
+      "RANDOMIZED",
+      "Unknown"
+    ],
+    "masking": [
+      "DOUBLE",
+      "NONE",
+      "QUADRUPLE",
+      "SINGLE",
+      "TRIPLE",
+      "Unknown"
+    ],
+    "intervention_model": [
+      "CROSSOVER",
+      "FACTORIAL",
+      "PARALLEL",
+      "SEQUENTIAL",
+      "SINGLE_GROUP",
+      "Unknown"
+    ],
+    "primary_purpose": [
+      "BASIC_SCIENCE",
+      "DEVICE_FEASIBILITY",
+      "DIAGNOSTIC",
+      "ECT",
+      "HEALTH_SERVICES_RESEARCH",
+      "OTHER",
+      "PREVENTION",
+      "SCREENING",
+      "SUPPORTIVE_CARE",
+      "TREATMENT",
+      "Unknown"
+    ],
+    "lead_agency_class": [
+      "AMBIG",
+      "FED",
+      "INDIV",
+      "INDUSTRY",
+      "NETWORK",
+      "NIH",
+      "OTHER",
+      "OTHER_GOV",
+      "UNKNOWN"
+    ]
+  },
+  "missing_text": "Unknown",
+  "trained_through_year": 2015,
+  "random_state": 42
+}
