@@ -1,3 +1,6 @@
 *.duckdb filter=lfs diff=lfs merge=lfs -text
 *.parquet filter=lfs diff=lfs merge=lfs -text
 parquet/*.parquet filter=lfs diff=lfs merge=lfs -text
+models/**/*.pkl filter=lfs diff=lfs merge=lfs -text
+models/**/*.joblib filter=lfs diff=lfs merge=lfs -text
+reports/**/*.parquet filter=lfs diff=lfs merge=lfs -text

@@ -13,3 +13,25 @@ aact.duckdb
 data/*
 parquet/*
 dev_rough/*
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
+.env.*
+secrets.toml
+*credentials*.json
+*service-account*.json
+
+# Virtual environments
+.venv/
+venv/
+
+# Dashboard backups
+dashboard_backup/
