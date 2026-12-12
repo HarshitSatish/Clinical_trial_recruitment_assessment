@@ -1,9 +1,8 @@
-aact.duckdb
-parquet/*.parquet
-!parquet/mart_trial_analysis.parquet
 __pycache__/
 .env
+.pgpass
 .venv/
+venv/
 .ruff_cache/
 
 .DS_Store
@@ -12,4 +11,5 @@ __pycache__/
 
 aact.duckdb
 data/*
+parquet/*
 dev_rough/*
