@@ -1,0 +1,214 @@
+
+/* ==================================================
+   1. Apple Design System
+   ================================================== */
+
+:root {
+    --apple-blue: #0071E3;
+    --apple-background: #F5F5F7;
+    --apple-surface: #FFFFFF;
+    --apple-text: #1D1D1F;
+    --apple-secondary: #86868B;
+    --apple-border: #E5E5E7;
+    --apple-radius: 18px;
+}
+
+
+/* ==================================================
+   2. Application Layout
+   ================================================== */
+
+.stApp {
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+}
+
+.block-container,
+[data-testid="stMainBlockContainer"] {
+    max-width: 1440px;
+    padding: 5rem 2.5rem 4rem !important;
+}
+
+[data-testid="stHeader"] {
+    background: var(--apple-background);
+}
+
+
+/* ==================================================
+   3. Typography
+   ================================================== */
+
+.stApp h1 {
+    font-size: 2.25rem;
+    font-weight: 650;
+    letter-spacing: -0.045em;
+}
+
+.stApp h2,
+.stApp h3 {
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+
+/* ==================================================
+   4. Sidebar and Navigation
+   ================================================== */
+
+[data-testid="stSidebar"] {
+    background: var(--apple-surface);
+    border-right: 1px solid var(--apple-border);
+}
+
+[data-testid="stSidebarNav"] a {
+    border-radius: 10px;
+    min-height: 40px;
+    padding: 8px 12px;
+    transition: background 0.18s ease;
+}
+
+[data-testid="stSidebarNav"] a:hover {
+    background: #F0F5FC;
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+    background: #E8F2FF;
+    color: var(--apple-blue);
+    font-weight: 650;
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] span,
+[data-testid="stSidebarNav"] a[aria-current="page"] svg {
+    color: var(--apple-blue);
+}
+
+
+/* ==================================================
+   5. KPI Cards
+   ================================================== */
+
+[data-testid="stMetric"] {
+    background: var(--apple-surface);
+    border: 1px solid var(--apple-border);
+    border-radius: var(--apple-radius);
+    padding: 20px;
+    min-height: 110px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.045);
+    transition: box-shadow 0.22s ease,
+                transform 0.22s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 2rem;
+    font-weight: 650;
+    letter-spacing: -0.04em;
+}
+
+
+/* ==================================================
+   6. Containers and Charts
+   ================================================== */
+
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stPlotlyChart"] {
+    background: var(--apple-surface);
+    border: 1px solid var(--apple-border);
+    border-radius: var(--apple-radius);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.035);
+}
+
+[data-testid="stPlotlyChart"] {
+    padding: 12px;
+    overflow: hidden;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+/* ==================================================
+   7. Buttons and Input Fields
+   ================================================== */
+
+.stButton button,
+.stDownloadButton button,
+[data-testid="stFormSubmitButton"] button {
+    border-radius: 10px;
+    min-height: 42px;
+    transition: box-shadow 0.2s ease,
+                transform 0.2s ease;
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+    box-shadow: 0 3px 12px rgba(0, 113, 227, 0.12);
+}
+
+[data-baseweb="select"] > div,
+[data-baseweb="input"],
+[data-baseweb="base-input"] {
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   8. Fade-in Animations
+   ================================================== */
+
+[data-testid="stMainBlockContainer"] {
+    animation: fadeIn 0.38s ease-out both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* ==================================================
+   9. Responsive Layout
+   ================================================== */
+
+@media (max-width: 800px) {
+    .block-container,
+    [data-testid="stMainBlockContainer"] {
+        padding: 5rem 1rem 3rem !important;
+    }
+
+    .stApp h1 {
+        font-size: 1.8rem;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.6rem;
+    }
+}
+
+
+/* ==================================================
+   10. Accessibility
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

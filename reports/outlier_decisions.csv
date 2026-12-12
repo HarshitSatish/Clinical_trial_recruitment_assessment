@@ -1,0 +1,8 @@
+decision,choice,limitation
+Model,Isolation Forest only,No cross-algorithm validation
+Cutoff,Training 97th percentile,"Operational baseline, not true prevalence"
+Category cap,Top 30 per feature; preserve Unknown,Original loop indentation issue; correction and rerun required
+Age,Median imputation,Missing upper age may be informative
+Site features,Included in primary descriptive model,Design-only sensitivity; prospective leakage possible
+Outcomes,Reporting only,Association is not causation
+Predictive feature,Deferred,Requires separate prospective evaluation

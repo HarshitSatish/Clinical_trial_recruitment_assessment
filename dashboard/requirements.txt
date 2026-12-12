@@ -1,0 +1,12 @@
+streamlit>=1.50
+pandas
+numpy
+plotly
+google-cloud-bigquery
+google-auth
+db-dtypes
+pyarrow
+scikit-learn==1.9.1
+scipy
+catboost
+joblib

@@ -1,0 +1,4 @@
+contamination,contamination_pct,percentile,threshold,is_default
+0.01,1.0,99.0,0.4680909928542872,False
+0.03,3.0,97.0,0.452963024757765,True
+0.05,5.0,95.0,0.44550628427042405,False

@@ -1,0 +1,12 @@
+decision,what we did,why,cost
+Source of the data,../data/mart_split.parquet from 02_eda,"one cohort and one split across prediction, clustering and outlier detection",this notebook cannot run before the EDA notebook has been run
+Split,"the EDA's split column, not re-derived here",a second cutoff would describe a different population,none
+Feature set,design only,"step 7d: with the site counts in, shuffled data clusters BETTER than real data at k=3 (ratio 0.84); without them the same k=3 scores 3.02. The site columns manufacture a split that is not in the trials. A wider 10+5 set also diluted the signal, reaching only 1.5x","a real part of trial design is left out of the grouping, and it is reported separately in the profile table instead"
+k,5,"step 7d: with the design-only features, k=5 gives the largest ratio over the shuffled control (3.33, against 3.02 at k=3 and 2.28 at k=7)","silhouette on one-hot data is small in absolute terms; the choice rests on the ratio against the control, not on the raw number"
+Drop is_multinational,dropped,"Cramer's V 0.708 with has_us_facility, so the concept counts twice in every distance",none; it is derivable from country_count
+Cap categories at 30,the rest become 'Other',"one-hot width makes all distances look alike, which flattens the silhouette",rare designs lose their identity
+Log then scale,"number_of_facilities, country_count, condition_count, intervention_count, collaborator_count, criteria_length","the EDA measured skew above 3 on these; one 1,200-site trial would be its own cluster",none material
+Median impute,fitted on train only,k-means cannot take NaN at all,"invents values, which is why the site columns get no was-missing flag"
+Evidence the clusters are real,shuffled-column control plus bootstrap and seed ARI,"step 7d: k-means returns clusters whether or not the data has any, so the silhouette number means little without a null to compare against","the control is a sample estimate, and the shuffle keeps each column's own distribution but not its relationships"
+n_init = 25,raised from 10,"step 7d: comparing single-start runs across seeds gave a mean ARI of 0.44, so the objective has several comparable optima and one start is not enough",slower to fit
+Hierarchical on a sample,"Ward, 5,000 rows",all pairwise distances is O(n^2) memory; it cannot run on the full training slice,the agreement measure is a sample estimate

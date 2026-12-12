@@ -1,0 +1,6 @@
+,base_rate,pr_auc,lift_over_base,roc_auc,recall_top10,recall_top20,brier,lift_over_base_rate
+phase rate,0.1596,0.2123,1.3297,0.5873,0.1758,0.3281,0.1323,1.33
+logistic regression,0.1596,0.3183,1.994,0.7105,0.2396,0.4135,0.2148,1.99
+CatBoost (default),0.1596,0.386,2.4176,0.7455,0.2742,0.45,0.118,2.42
+XGBoost,0.1596,0.342,2.1422,0.7246,0.2612,0.4283,0.1221,2.14
+CatBoost (tuned),0.1596,0.391,2.4491,0.7472,0.2742,0.452,0.1177,2.45
