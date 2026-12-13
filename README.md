@@ -36,6 +36,14 @@ Three machine learning models are integrated into an interactive Streamlit dashb
 | Cluster Stop Rates | 10.9%–20.2% |
 | Clustering Stability | 0.91 |
 
+## Team Contributions
+
+| Member | Contributions |
+| --- | --- |
+| Harshit Satishkumar | AACT extraction and dataset creation, Streamlit dashboard |
+| Kunal Juvvala | BigQuery setup and data loading, clustering analysis, final report and README |
+| Nishnath Kandarpa | Exploratory data analysis, prediction model, outlier detection, CI/CD |
+
 ## Dataset
 
 **Source:** [AACT — Aggregate Analysis of ClinicalTrials.gov](https://aact.ctti-clinicaltrials.org/)
