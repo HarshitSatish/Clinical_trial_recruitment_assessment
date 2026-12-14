@@ -40,9 +40,9 @@ Three machine learning models are integrated into an interactive Streamlit dashb
 
 | Member | Contributions |
 | --- | --- |
-| Harshit Satishkumar | AACT extraction and dataset creation, Streamlit dashboard |
+| Harshit Satishkumar | AACT extraction and dataset creation, outlier detection, Streamlit dashboard |
 | Kunal Juvvala | BigQuery setup and data loading, clustering analysis, final report and README |
-| Nishnath Kandarpa | Exploratory data analysis, prediction model, outlier detection, CI/CD |
+| Nishnath Kandarpa | Exploratory data analysis, prediction model, CI/CD |
 
 ## Dataset
 
